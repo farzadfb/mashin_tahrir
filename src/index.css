@@ -1,0 +1,60 @@
+@import "@fontsource/vazirmatn/400.css";
+@import "@fontsource/vazirmatn/600.css";
+@import "@fontsource/vazirmatn/700.css";
+@import "@fontsource/courier-prime/400.css";
+@import "@fontsource/courier-prime/700.css";
+@import "@fontsource/special-elite/400.css";
+@import "@fontsource/cutive-mono/400.css";
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-ui: "Vazirmatn", system-ui, -apple-system, sans-serif;
+    --font-courier: "Courier Prime", "Vazirmatn", monospace;
+    --font-elite: "Special Elite", "Vazirmatn", monospace;
+    --font-cutive: "Cutive Mono", "Vazirmatn", monospace;
+    --font-persian-mono: "Vazirmatn", "Courier Prime", monospace;
+  }
+
+  html, body, #root {
+    height: 100%;
+    font-family: var(--font-ui);
+    overscroll-behavior: none;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #d49b4b;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle industrial scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(160, 148, 130, 0.25);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 155, 75, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

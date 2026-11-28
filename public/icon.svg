@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#171513"/>
+  <rect x="44" y="44" width="424" height="424" rx="72" fill="#1e1b18" stroke="#3a332b" stroke-width="6"/>
+  <!-- Paper sheet -->
+  <path d="M136 86 H376 V254 H136 Z" fill="#efe9dc" stroke="#cfc6b4" stroke-width="4"/>
+  <line x1="168" y1="132" x2="344" y2="132" stroke="#4a4238" stroke-width="8" stroke-linecap="round"/>
+  <line x1="168" y1="168" x2="310" y2="168" stroke="#4a4238" stroke-width="8" stroke-linecap="round"/>
+  <line x1="168" y1="204" x2="274" y2="204" stroke="#6b6154" stroke-width="8" stroke-linecap="round"/>
+  <!-- Metal paper bail -->
+  <rect x="108" y="236" width="296" height="14" rx="4" fill="#8b9096" stroke="#2d3033" stroke-width="3"/>
+  <rect x="148" y="229" width="24" height="28" rx="4" fill="#2c2d30"/>
+  <rect x="340" y="229" width="24" height="28" rx="4" fill="#2c2d30"/>
+  <!-- Type guide V slot -->
+  <path d="M226 266 L248 310 H264 L286 266 H270 L256 294 L242 266 Z" fill="#a8aeb5"/>
+  <!-- Fan of steel typebars -->
+  <g stroke="#7c828a" stroke-width="10" stroke-linecap="round">
+    <line x1="118" y1="408" x2="196" y2="336"/>
+    <line x1="158" y1="420" x2="216" y2="342"/>
+    <line x1="204" y1="428" x2="236" y2="348"/>
+    <line x1="256" y1="432" x2="256" y2="314" stroke="#d49b4b" stroke-width="12"/>
+    <line x1="308" y1="428" x2="276" y2="348"/>
+    <line x1="354" y1="420" x2="296" y2="342"/>
+    <line x1="394" y1="408" x2="316" y2="336"/>
+  </g>
+  <circle cx="256" cy="306" r="10" fill="#d49b4b"/>
+</svg>
